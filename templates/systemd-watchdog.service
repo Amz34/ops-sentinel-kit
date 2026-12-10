@@ -1,0 +1,8 @@
+[Unit]
+Description=Bounded Browser Automation Worker
+After=network-online.target
+
+[Service]
+Type=oneshot
+TimeoutStartSec=45s
+ExecStart=/usr/local/bin/worker --cdp-timeout 30000
